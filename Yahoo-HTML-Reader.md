@@ -1,0 +1,1 @@
+This script reads a folder on my desktop which contains data parsed from Yahoo Finance and searches for the debt-to-equity ratio, time, and ticker symbol for each individual file. It appends this information to a Pandas dataframe. Then, it saves the dataframe to a csv file.
