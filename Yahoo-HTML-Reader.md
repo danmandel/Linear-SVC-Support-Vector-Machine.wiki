@@ -1,4 +1,4 @@
-This script reads a folder on my desktop which contains downloaded HTMLfiles of Yahoo Finance pages. Each stock has its own directory, which is referred to as "each_dir" in the code, and by the actual stock name in the path. It then takes the following elements for each HTML file:
+This script reads a folder on my desktop which contains downloaded HTML files of Yahoo Finance pages. Each stock has its own directory, which is referred to as "each_dir" in the code, and by the actual stock name in the path. It then takes the following elements for each HTML file:
 
 +The script takes the ticker symbol(ticker) by splitting the path of the folder by backslashes and taking the second-to-last one or [-1].
 
